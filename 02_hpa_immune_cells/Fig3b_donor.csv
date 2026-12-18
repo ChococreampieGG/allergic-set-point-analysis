@@ -1,0 +1,413 @@
+"gene","cell_type","value"
+"FOXP3","eosinophil",0.0678
+"FFAR2","eosinophil",102.4812
+"HCAR2","eosinophil",0.0307
+"FFAR3","eosinophil",0
+"FOXP3","classical monocyte",0.3401
+"FFAR2","classical monocyte",4.0958
+"HCAR2","classical monocyte",7.1268
+"FFAR3","classical monocyte",0.199
+"FOXP3","intermediate monocyte",0.0283
+"FFAR2","intermediate monocyte",11.6718
+"HCAR2","intermediate monocyte",20.113
+"FFAR3","intermediate monocyte",1.522
+"FOXP3","non-classical monocyte",0.0152
+"FFAR2","non-classical monocyte",10.2456
+"HCAR2","non-classical monocyte",68.2545
+"FFAR3","non-classical monocyte",0.2844
+"FOXP3","MAIT T-cell",0.1258
+"FFAR2","MAIT T-cell",0.0679
+"HCAR2","MAIT T-cell",0.0133
+"FFAR3","MAIT T-cell",0
+"FOXP3","gdT-cell",0.1011
+"FFAR2","gdT-cell",0.111
+"HCAR2","gdT-cell",0.0108
+"FFAR3","gdT-cell",0
+"FOXP3","plasmacytoid DC",0.1149
+"FFAR2","plasmacytoid DC",0.1523
+"HCAR2","plasmacytoid DC",0
+"FFAR3","plasmacytoid DC",0
+"FOXP3","myeloid DC",0.0635
+"FFAR2","myeloid DC",1.003
+"HCAR2","myeloid DC",1.7696
+"FFAR3","myeloid DC",0.1348
+"FOXP3","naive B-cell",0.0323
+"FFAR2","naive B-cell",0.4769
+"HCAR2","naive B-cell",0.0117
+"FFAR3","naive B-cell",0.0795
+"FOXP3","memory CD8 T-cell",0.4736
+"FFAR2","memory CD8 T-cell",0.0748
+"HCAR2","memory CD8 T-cell",0.0426
+"FFAR3","memory CD8 T-cell",0
+"FOXP3","NK-cell",0.0277
+"FFAR2","NK-cell",0.085
+"HCAR2","NK-cell",0.0085
+"FFAR3","NK-cell",0
+"FOXP3","memory CD4 T-cell",4.9531
+"FFAR2","memory CD4 T-cell",0.0373
+"HCAR2","memory CD4 T-cell",0
+"FFAR3","memory CD4 T-cell",0
+"FOXP3","naive CD4 T-cell",1.4556
+"FFAR2","naive CD4 T-cell",0.0658
+"HCAR2","naive CD4 T-cell",0
+"FFAR3","naive CD4 T-cell",0
+"FOXP3","naive CD8 T-cell",0.0221
+"FFAR2","naive CD8 T-cell",0.0605
+"HCAR2","naive CD8 T-cell",0.0506
+"FFAR3","naive CD8 T-cell",0
+"FOXP3","memory B-cell",0.0489
+"FFAR2","memory B-cell",0.1022
+"HCAR2","memory B-cell",0.0052
+"FFAR3","memory B-cell",0
+"FOXP3","T-reg",93.0815
+"FFAR2","T-reg",0.1082
+"HCAR2","T-reg",0.0077
+"FFAR3","T-reg",0
+"FOXP3","neutrophil",0.0834
+"FFAR2","neutrophil",400.3992
+"HCAR2","neutrophil",281.3696
+"FFAR3","neutrophil",3.3617
+"FOXP3","classical monocyte",0.0129
+"FFAR2","classical monocyte",1.4025
+"HCAR2","classical monocyte",2.0763
+"FFAR3","classical monocyte",0
+"FOXP3","eosinophil",0.0523
+"FFAR2","eosinophil",128.4578
+"HCAR2","eosinophil",2.539
+"FFAR3","eosinophil",1.4962
+"FOXP3","gdT-cell",0.0216
+"FFAR2","gdT-cell",0.0089
+"HCAR2","gdT-cell",0.0086
+"FFAR3","gdT-cell",0
+"FOXP3","intermediate monocyte",0.7105
+"FFAR2","intermediate monocyte",4.0382
+"HCAR2","intermediate monocyte",4.0693
+"FFAR3","intermediate monocyte",0.0098
+"FOXP3","MAIT T-cell",0.5868
+"FFAR2","MAIT T-cell",0
+"HCAR2","MAIT T-cell",0.0094
+"FFAR3","MAIT T-cell",0.0109
+"FOXP3","memory B-cell",0.0156
+"FFAR2","memory B-cell",0.0345
+"HCAR2","memory B-cell",0
+"FFAR3","memory B-cell",0
+"FOXP3","memory CD4 T-cell",8.16
+"FFAR2","memory CD4 T-cell",0.1003
+"HCAR2","memory CD4 T-cell",0.0689
+"FFAR3","memory CD4 T-cell",0
+"FOXP3","memory CD8 T-cell",0.0119
+"FFAR2","memory CD8 T-cell",0.0905
+"HCAR2","memory CD8 T-cell",0.026
+"FFAR3","memory CD8 T-cell",0.0059
+"FOXP3","myeloid DC",0.0308
+"FFAR2","myeloid DC",0.9906
+"HCAR2","myeloid DC",1.2268
+"FFAR3","myeloid DC",0
+"FOXP3","naive B-cell",0.1602
+"FFAR2","naive B-cell",0.1083
+"HCAR2","naive B-cell",0.0078
+"FFAR3","naive B-cell",0
+"FOXP3","naive CD4 T-cell",0.4007
+"FFAR2","naive CD4 T-cell",0.0666
+"HCAR2","naive CD4 T-cell",0.0715
+"FFAR3","naive CD4 T-cell",0
+"FOXP3","naive CD8 T-cell",0
+"FFAR2","naive CD8 T-cell",0.0977
+"HCAR2","naive CD8 T-cell",0.0193
+"FFAR3","naive CD8 T-cell",0
+"FOXP3","neutrophil",0.028
+"FFAR2","neutrophil",191.7293
+"HCAR2","neutrophil",176.2142
+"FFAR3","neutrophil",0.9027
+"FOXP3","NK-cell",0.0185
+"FFAR2","NK-cell",0
+"HCAR2","NK-cell",0
+"FFAR3","NK-cell",0
+"FOXP3","plasmacytoid DC",0.0428
+"FFAR2","plasmacytoid DC",0.0924
+"HCAR2","plasmacytoid DC",0.0081
+"FFAR3","plasmacytoid DC",0
+"FOXP3","T-reg",48.6711
+"FFAR2","T-reg",0.0724
+"HCAR2","T-reg",0.0102
+"FFAR3","T-reg",0
+"FOXP3","basophil",0.0738
+"FFAR2","basophil",3.2598
+"HCAR2","basophil",47.2257
+"FFAR3","basophil",0
+"FOXP3","classical monocyte",0.0097
+"FFAR2","classical monocyte",1.3072
+"HCAR2","classical monocyte",1.7058
+"FFAR3","classical monocyte",0
+"FOXP3","eosinophil",0
+"FFAR2","eosinophil",74.038
+"HCAR2","eosinophil",0.0198
+"FFAR3","eosinophil",0
+"FOXP3","gdT-cell",0
+"FFAR2","gdT-cell",0.036
+"HCAR2","gdT-cell",0
+"FFAR3","gdT-cell",0
+"FOXP3","intermediate monocyte",0.023
+"FFAR2","intermediate monocyte",7.2936
+"HCAR2","intermediate monocyte",1.8255
+"FFAR3","intermediate monocyte",1.3214
+"FOXP3","MAIT T-cell",0.677
+"FFAR2","MAIT T-cell",0.0794
+"HCAR2","MAIT T-cell",0
+"FFAR3","MAIT T-cell",0
+"FOXP3","memory B-cell",0.0765
+"FFAR2","memory B-cell",0.2475
+"HCAR2","memory B-cell",0
+"FFAR3","memory B-cell",0
+"FOXP3","memory CD4 T-cell",4.11
+"FFAR2","memory CD4 T-cell",0.0401
+"HCAR2","memory CD4 T-cell",0
+"FFAR3","memory CD4 T-cell",0
+"FOXP3","memory CD8 T-cell",0.0868
+"FFAR2","memory CD8 T-cell",0.0547
+"HCAR2","memory CD8 T-cell",0
+"FFAR3","memory CD8 T-cell",0
+"FOXP3","myeloid DC",0.0226
+"FFAR2","myeloid DC",0.8935
+"HCAR2","myeloid DC",2.8196
+"FFAR3","myeloid DC",0
+"FOXP3","naive B-cell",0.0842
+"FFAR2","naive B-cell",0.1295
+"HCAR2","naive B-cell",0.068
+"FFAR3","naive B-cell",0
+"FOXP3","naive CD4 T-cell",1.0674
+"FFAR2","naive CD4 T-cell",0.0336
+"HCAR2","naive CD4 T-cell",0
+"FFAR3","naive CD4 T-cell",0
+"FOXP3","naive CD8 T-cell",0
+"FFAR2","naive CD8 T-cell",0.0496
+"HCAR2","naive CD8 T-cell",0.0241
+"FFAR3","naive CD8 T-cell",0
+"FOXP3","neutrophil",0
+"FFAR2","neutrophil",217.324
+"HCAR2","neutrophil",114.6998
+"FFAR3","neutrophil",3.8842
+"FOXP3","NK-cell",0.011
+"FFAR2","NK-cell",0.0527
+"HCAR2","NK-cell",0
+"FFAR3","NK-cell",0
+"FOXP3","non-classical monocyte",0.0194
+"FFAR2","non-classical monocyte",5.7418
+"HCAR2","non-classical monocyte",12.4281
+"FFAR3","non-classical monocyte",0.3555
+"FOXP3","plasmacytoid DC",0.0082
+"FFAR2","plasmacytoid DC",0.0787
+"HCAR2","plasmacytoid DC",0.0119
+"FFAR3","plasmacytoid DC",0
+"FOXP3","T-reg",39.2506
+"FFAR2","T-reg",0.0502
+"HCAR2","T-reg",0.0047
+"FFAR3","T-reg",0
+"FOXP3","basophil",0.1578
+"FFAR2","basophil",1.0663
+"HCAR2","basophil",49.4915
+"FFAR3","basophil",0
+"FOXP3","classical monocyte",0.0248
+"FFAR2","classical monocyte",1.0482
+"HCAR2","classical monocyte",1.2837
+"FFAR3","classical monocyte",0
+"FOXP3","eosinophil",0.0061
+"FFAR2","eosinophil",51.2016
+"HCAR2","eosinophil",1.4104
+"FFAR3","eosinophil",2.2048
+"FOXP3","gdT-cell",0.0189
+"FFAR2","gdT-cell",0.1109
+"HCAR2","gdT-cell",0.0176
+"FFAR3","gdT-cell",0
+"FOXP3","intermediate monocyte",0.0311
+"FFAR2","intermediate monocyte",2.3636
+"HCAR2","intermediate monocyte",0.0349
+"FFAR3","intermediate monocyte",0
+"FOXP3","MAIT T-cell",0.2142
+"FFAR2","MAIT T-cell",0.1106
+"HCAR2","MAIT T-cell",0.0351
+"FFAR3","MAIT T-cell",0
+"FOXP3","memory B-cell",0.0374
+"FFAR2","memory B-cell",0.0706
+"HCAR2","memory B-cell",0
+"FFAR3","memory B-cell",0
+"FOXP3","memory CD4 T-cell",5.1291
+"FFAR2","memory CD4 T-cell",0.1116
+"HCAR2","memory CD4 T-cell",0.0305
+"FFAR3","memory CD4 T-cell",0
+"FOXP3","memory CD8 T-cell",0.2058
+"FFAR2","memory CD8 T-cell",0.0872
+"HCAR2","memory CD8 T-cell",0.0111
+"FFAR3","memory CD8 T-cell",0
+"FOXP3","myeloid DC",0.0275
+"FFAR2","myeloid DC",0.964
+"HCAR2","myeloid DC",0.0915
+"FFAR3","myeloid DC",0
+"FOXP3","naive B-cell",0.0518
+"FFAR2","naive B-cell",0.284
+"HCAR2","naive B-cell",0.0393
+"FFAR3","naive B-cell",0
+"FOXP3","naive CD4 T-cell",0.9723
+"FFAR2","naive CD4 T-cell",0.0627
+"HCAR2","naive CD4 T-cell",0.0108
+"FFAR3","naive CD4 T-cell",0
+"FOXP3","naive CD8 T-cell",0.009
+"FFAR2","naive CD8 T-cell",0.0992
+"HCAR2","naive CD8 T-cell",0.2285
+"FFAR3","naive CD8 T-cell",0
+"FOXP3","neutrophil",0.0968
+"FFAR2","neutrophil",171.1963
+"HCAR2","neutrophil",130.8129
+"FFAR3","neutrophil",0.0083
+"FOXP3","NK-cell",0.0665
+"FFAR2","NK-cell",0.126
+"HCAR2","NK-cell",0.0159
+"FFAR3","NK-cell",0
+"FOXP3","non-classical monocyte",0.136
+"FFAR2","non-classical monocyte",7.1018
+"HCAR2","non-classical monocyte",11.8482
+"FFAR3","non-classical monocyte",0
+"FOXP3","plasmacytoid DC",0
+"FFAR2","plasmacytoid DC",0.2516
+"HCAR2","plasmacytoid DC",0
+"FFAR3","plasmacytoid DC",0
+"FOXP3","T-reg",38.8471
+"FFAR2","T-reg",0.0307
+"HCAR2","T-reg",0.0214
+"FFAR3","T-reg",0
+"FOXP3","gdT-cell",0.0203
+"FFAR2","gdT-cell",0.1016
+"HCAR2","gdT-cell",0
+"FFAR3","gdT-cell",0
+"FOXP3","eosinophil",0.0249
+"FFAR2","eosinophil",82.7082
+"HCAR2","eosinophil",3.9859
+"FFAR3","eosinophil",0
+"FOXP3","neutrophil",0.0601
+"FFAR2","neutrophil",233.8079
+"HCAR2","neutrophil",153.5888
+"FFAR3","neutrophil",1.6796
+"FOXP3","classical monocyte",0.0459
+"FFAR2","classical monocyte",2.4461
+"HCAR2","classical monocyte",1.5037
+"FFAR3","classical monocyte",0.2013
+"FOXP3","intermediate monocyte",0.0471
+"FFAR2","intermediate monocyte",4.0234
+"HCAR2","intermediate monocyte",2.8618
+"FFAR3","intermediate monocyte",0
+"FOXP3","non-classical monocyte",0.0401
+"FFAR2","non-classical monocyte",4.2036
+"HCAR2","non-classical monocyte",9.4952
+"FFAR3","non-classical monocyte",0
+"FOXP3","MAIT T-cell",0.0053
+"FFAR2","MAIT T-cell",0.0584
+"HCAR2","MAIT T-cell",0.0153
+"FFAR3","MAIT T-cell",0
+"FOXP3","basophil",0
+"FFAR2","basophil",1.5426
+"HCAR2","basophil",32.6499
+"FFAR3","basophil",0
+"FOXP3","naive CD4 T-cell",1.1442
+"FFAR2","naive CD4 T-cell",0.1075
+"HCAR2","naive CD4 T-cell",0.0156
+"FFAR3","naive CD4 T-cell",0
+"FOXP3","memory CD4 T-cell",1.9766
+"FFAR2","memory CD4 T-cell",0.0457
+"HCAR2","memory CD4 T-cell",0.0118
+"FFAR3","memory CD4 T-cell",0
+"FOXP3","naive CD8 T-cell",0.041
+"FFAR2","naive CD8 T-cell",0.1377
+"HCAR2","naive CD8 T-cell",0.0504
+"FFAR3","naive CD8 T-cell",0.0121
+"FOXP3","plasmacytoid DC",0.0392
+"FFAR2","plasmacytoid DC",0.2215
+"HCAR2","plasmacytoid DC",0.0214
+"FFAR3","plasmacytoid DC",0
+"FOXP3","myeloid DC",0.1112
+"FFAR2","myeloid DC",0.81
+"HCAR2","myeloid DC",3.0477
+"FFAR3","myeloid DC",0.3218
+"FOXP3","naive B-cell",0.0187
+"FFAR2","naive B-cell",0.0401
+"HCAR2","naive B-cell",0.0159
+"FFAR3","naive B-cell",0.0257
+"FOXP3","memory B-cell",0.0516
+"FFAR2","memory B-cell",0.035
+"HCAR2","memory B-cell",0.9982
+"FFAR3","memory B-cell",0
+"FOXP3","NK-cell",0.0263
+"FFAR2","NK-cell",0.1903
+"HCAR2","NK-cell",0
+"FFAR3","NK-cell",0
+"FOXP3","T-reg",51.3892
+"FFAR2","T-reg",0.0801
+"HCAR2","T-reg",0.07
+"FFAR3","T-reg",0
+"FOXP3","neutrophil",0.0142
+"FFAR2","neutrophil",284.6996
+"HCAR2","neutrophil",207.1732
+"FFAR3","neutrophil",7.0247
+"FOXP3","MAIT T-cell",0.0166
+"FFAR2","MAIT T-cell",0.0619
+"HCAR2","MAIT T-cell",0.05
+"FFAR3","MAIT T-cell",0
+"FOXP3","gdT-cell",0.008
+"FFAR2","gdT-cell",0.1003
+"HCAR2","gdT-cell",0
+"FFAR3","gdT-cell",0
+"FOXP3","plasmacytoid DC",0.3085
+"FFAR2","plasmacytoid DC",0.13
+"HCAR2","plasmacytoid DC",0.0222
+"FFAR3","plasmacytoid DC",0
+"FOXP3","eosinophil",0.0792
+"FFAR2","eosinophil",71.1735
+"HCAR2","eosinophil",7.8041
+"FFAR3","eosinophil",11.5644
+"FOXP3","basophil",0
+"FFAR2","basophil",6.5588
+"HCAR2","basophil",26.1866
+"FFAR3","basophil",0
+"FOXP3","NK-cell",0
+"FFAR2","NK-cell",0.0088
+"HCAR2","NK-cell",0
+"FFAR3","NK-cell",0
+"FOXP3","naive B-cell",0.0121
+"FFAR2","naive B-cell",0.0741
+"HCAR2","naive B-cell",0.0066
+"FFAR3","naive B-cell",0
+"FOXP3","memory B-cell",0.0163
+"FFAR2","memory B-cell",0.0687
+"HCAR2","memory B-cell",0.0296
+"FFAR3","memory B-cell",0
+"FOXP3","T-reg",41.0296
+"FFAR2","T-reg",0.0661
+"HCAR2","T-reg",0.0177
+"FFAR3","T-reg",0
+"FOXP3","classical monocyte",0.0178
+"FFAR2","classical monocyte",2.6906
+"HCAR2","classical monocyte",1.4483
+"FFAR3","classical monocyte",0.0857
+"FOXP3","intermediate monocyte",0.0283
+"FFAR2","intermediate monocyte",4.3878
+"HCAR2","intermediate monocyte",2.9292
+"FFAR3","intermediate monocyte",0.2758
+"FOXP3","non-classical monocyte",0.0109
+"FFAR2","non-classical monocyte",5.6748
+"HCAR2","non-classical monocyte",18.3017
+"FFAR3","non-classical monocyte",0.2885
+"FOXP3","naive CD8 T-cell",0.0785
+"FFAR2","naive CD8 T-cell",0.0906
+"HCAR2","naive CD8 T-cell",0.0074
+"FFAR3","naive CD8 T-cell",0
+"FOXP3","memory CD8 T-cell",0.5069
+"FFAR2","memory CD8 T-cell",0.0374
+"HCAR2","memory CD8 T-cell",0.015
+"FFAR3","memory CD8 T-cell",0
+"FOXP3","naive CD4 T-cell",0.5684
+"FFAR2","naive CD4 T-cell",0.0484
+"HCAR2","naive CD4 T-cell",0
+"FFAR3","naive CD4 T-cell",0
+"FOXP3","memory CD4 T-cell",3.3392
+"FFAR2","memory CD4 T-cell",0.0532
+"HCAR2","memory CD4 T-cell",0.0377
+"FFAR3","memory CD4 T-cell",0

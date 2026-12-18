@@ -1,0 +1,117 @@
+"query","mapped_gene","reported_gene","snp","trait","mapped_trait","p_value","or_beta","pubmed","allergy","gw_sig"
+"HCAR2","KNTC1 - HCAR2","","rs612057","ICD10 B35: Dermatophytosis","dermatophytosis",9e-14,1.0263,41792138,TRUE,TRUE
+"IL33","GTF3AP1 - IL33","NR","rs1888909","Eosinophil count","eosinophil count",0,NA,32888493,TRUE,TRUE
+"IL33","GTF3AP1 - IL33","NR","rs1888909","Eosinophil count","eosinophil count",0,0.095262,32888493,TRUE,TRUE
+"IL33","GTF3AP1 - IL33","RP11-575C20.1","rs1888909","Eosinophil percentage of white cells","eosinophil percentage of leukocytes",4e-255,0.08975637,32888494,TRUE,TRUE
+"IL33","GTF3AP1 - IL33","","rs1888909","Eosinophill count (UKB data field 30150)","eosinophil count",2e-250,0.076284416,39789286,TRUE,TRUE
+"IL33","GTF3AP1 - IL33","RP11-575C20.1","rs1888909","Eosinophil count","eosinophil count",4e-229,0.08715122,32888494,TRUE,TRUE
+"IL33","GTF3AP1 - IL33","","rs992969","Eosinophil count","eosinophil count",2e-213,0.0624,34594039,TRUE,TRUE
+"IL33","GTF3AP1 - IL33","","rs1888909","eosinophil (fraction, mean, inv-norm transformed)","eosinophil count",3e-207,0.106,39024449,TRUE,TRUE
+"IL33","GTF3AP1 - IL33","","rs1888909","eosinophil (fraction, maximum, inv-norm transformed)","eosinophil count",7e-168,0.09279,39024449,TRUE,TRUE
+"IL33","GTF3AP1 - IL33","","rs1888909","Eosinophil count","eosinophil count",9e-154,NA,34469753,TRUE,TRUE
+"IL33","GTF3AP1 - IL33","","rs1888909","eosinophil (fraction, mean, inv-norm transformed)","eosinophil count",1e-147,0.08835,39024449,TRUE,TRUE
+"IL33","GTF3AP1 - IL33","","rs1888909","eosinophil (absolute count, maximum, inv-norm transformed)","eosinophil count",4e-143,0.08919,39024449,TRUE,TRUE
+"IL33","GTF3AP1 - IL33","","rs1888909","eosinophil (fraction, maximum, inv-norm transformed)","eosinophil count",3e-130,0.07953,39024449,TRUE,TRUE
+"IL33","GTF3AP1 - IL33","","rs1888909","eosinophil (absolute count, mean, inv-norm transformed)","eosinophil count",2e-126,0.08301,39024449,TRUE,TRUE
+"IL33","GTF3AP1 - IL33","","rs1888909","Eosinophil count","eosinophil count",7e-125,0.1,35935937,TRUE,TRUE
+"IL33","GTF3AP1 - IL33","","rs1888909","eosinophil (absolute count, maximum, inv-norm transformed)","eosinophil count",1e-116,0.07738,39024449,TRUE,TRUE
+"IL33","GTF3AP1 - IL33","RANBP6, IL33","rs7848215","Asthma (childhood onset)","childhood onset asthma",5e-115,1.206,30929738,TRUE,TRUE
+"IL33","GTF3AP1 - IL33","IL33","rs992969","Asthma","asthma",8e-107,NA,32296059,TRUE,TRUE
+"IL33","GTF3AP1 - IL33","","rs928412","Asthma or chronic rhinosinusitis","chronic rhinosinusitis, asthma",4e-94,1.127384,41213931,TRUE,TRUE
+"IL33","GTF3AP1 - IL33","IL33","rs992969","Asthma","asthma",2e-78,1.1382953,32296059,TRUE,TRUE
+"IL33","GTF3AP1 - IL33","RANBP6, IL33","rs992969","Asthma","asthma",3e-72,1.151,30929738,TRUE,TRUE
+"IL33","GTF3AP1 - IL33","RANBP6, IL33","rs7848215","Asthma","asthma",9e-71,1.148,30929738,TRUE,TRUE
+"IL33","GTF3AP1 - IL33","","rs1888909","eosinophil (absolute count, minimum, inv-norm transformed)","eosinophil count",6e-69,0.05105,39024449,TRUE,TRUE
+"IL33","GTF3AP1 - IL33","","rs1888909","eosinophil (fraction, minimum, inv-norm transformed)","eosinophil count",8e-69,0.05199,39024449,TRUE,TRUE
+"IL33","GTF3AP1 - IL33","IL33, TPD52L3, RANBP6, KIAA2026, MIR4665, UHRF2","rs992969","Asthma","asthma",5e-67,1.1319132,31959851,TRUE,TRUE
+"IL33","GTF3AP1 - IL33","","rs3939286","Asthma","asthma",2e-66,0.12805137,39789286,TRUE,TRUE
+"IL33","GTF3AP1 - IL33","GLDC, IL33, KIAA2026, MIR4665, MLANA, RANBP6, TPD52L3, UHRF2","rs992969","Asthma","asthma",3e-64,1.127365,31619474,TRUE,TRUE
+"IL33","RANBP6 - GTF3AP1","RANBP6, IL33","rs340934","Asthma (childhood onset)","childhood onset asthma",3e-62,1.167,30929738,TRUE,TRUE
+"IL33","GTF3AP1 - IL33","IL33","rs928412","Asthma","asthma",5e-62,NA,31361310,TRUE,TRUE
+"IL33","GTF3AP1 - IL33","NR","rs928412","Asthma (childhood onset)","childhood onset asthma",3e-59,NA,31669095,TRUE,TRUE
+"IL33","IL33","IL33","rs149045797","Eosinophil percentage of white cells","eosinophil percentage of leukocytes",2e-58,0.26387036,32888494,TRUE,TRUE
+"IL33","GTF3AP1 - IL33","","rs928412","Asthma","asthma",2e-58,1.109046,41213931,TRUE,TRUE
+"IL33","IL33","IL33","rs149045797","Eosinophil count","eosinophil count",1e-56,0.2592606,32888494,TRUE,TRUE
+"IL33","GTF3AP1 - IL33","RANBP6, IL33","rs992969","Asthma","asthma",1e-56,0.11990876,34103634,TRUE,TRUE
+"IL33","GTF3AP1 - IL33","","rs992969","Asthma in any disease","asthma",4e-47,1.12637,36344522,TRUE,TRUE
+"IL33","GTF3AP1 - IL33","NR","rs3939286","Atopic asthma","atopic asthma",7e-44,NA,31669095,TRUE,TRUE
+"IL33","RANBP6 - GTF3AP1","RANBP6, IL33","rs62557312","Asthma","asthma",3e-43,1.13,30929738,TRUE,TRUE
+"IL33","GTF3AP1 - IL33","RANBP6, IL33","rs992969","Asthma (childhood onset)","childhood onset asthma",7e-42,1.248,31036433,TRUE,TRUE
+"IL33","RANBP6 - GTF3AP1","RANBP6, IL33","rs340934","Asthma","asthma",5e-41,1.122,30929738,TRUE,TRUE
+"IL33","GTF3AP1 - IL33","NR","rs928413","Asthma (childhood onset)","childhood onset asthma",2e-40,1.19,31036433,TRUE,TRUE
+"IL33","GTF3AP1 - IL33","NR","rs144829310","Allergic disease (asthma, hay fever or eczema)","asthma, Eczematoid dermatitis, allergic rhinitis",2e-37,1.098,31361310,TRUE,TRUE
+"IL33","GTF3AP1 - IL33","NR","rs992969","Nonatopic asthma","asthma",2e-37,NA,31669095,TRUE,TRUE
+"IL33","RANBP6 - GTF3AP1","IL33, KIAA2026, MIR4665, MLANA, RANBP6, TPD52L3","rs10975416","Asthma","asthma",5e-36,1.1040956,31619474,TRUE,TRUE
+"IL33","GTF3AP1 - IL33","RANBP6, IL33","rs144829310","Allergic disease (asthma, hay fever or eczema)","allergic disease",1e-35,1.09,29083406,TRUE,TRUE
+"IL33","GTF3AP1 - IL33","RANBP6, IL33","rs144829310","Asthma","asthma",1e-31,1.165,27182965,TRUE,TRUE
+"IL33","GTF3AP1 - IL33","","rs1888909","Asthma","asthma",5e-31,0.08906,39024449,TRUE,TRUE
+"IL33","GTF3AP1 - IL33","NR","rs992969","Asthma (adult onset)","adult onset asthma",8e-30,NA,31669095,TRUE,TRUE
+"IL33","GTF3AP1 - IL33","RANBP6, IL33","rs992969","Asthma (adult onset)","adult onset asthma",2e-29,1.095,30929738,TRUE,TRUE
+"IL33","GTF3AP1 - IL33","RANBP6, IL33","rs992969","Asthma","asthma",4e-29,1.1764705,29273806,TRUE,TRUE
+"IL33","GTF3AP1 - IL33","","rs992969","Asthma","asthma",2e-28,0.1001,34594039,TRUE,TRUE
+"IL33","GTF3AP1 - IL33","","rs992969","Pediatric asthma","childhood onset asthma",9e-28,0.1173,34594039,TRUE,TRUE
+"IL33","IL33 - SELENOTP1","intergenic","rs370820588","Eosinophil count","eosinophil count",3e-26,0.280968,27863252,TRUE,TRUE
+"IL33","IL33","NR","rs10815376","Asthma (childhood onset)","childhood onset asthma",6e-26,NA,31669095,TRUE,TRUE
+"IL33","GTF3AP1 - IL33","NR","rs144829310","Hay fever and/or eczema","Eczematoid dermatitis, allergic rhinitis",4e-25,1.086,31361310,TRUE,TRUE
+"IL33","GTF3AP1 - IL33","","rs1888909","Asthma","asthma",5e-24,0.09777,39024449,TRUE,TRUE
+"IL33","GTF3AP1 - IL33","","rs928412","Eosinophil count variance","eosinophil count",1e-23,0.0272736,40335489,TRUE,TRUE
+"IL33","RANBP6 - GTF3AP1","IL33","rs9775039","Asthma","asthma",7e-23,0.168054,29785011,TRUE,TRUE
+"IL33","IL33 - SELENOTP1","intergenic","rs143215670","Sum eosinophil basophil counts","basophil count, eosinophil count",1e-22,0.2600724,27863252,TRUE,TRUE
+"IL33","RANBP6 - GTF3AP1","GLDC, IL33, TPD52L3, UHRF2","rs9775039","Asthma or allergic disease (pleiotropy)","asthma, allergic disease",4e-22,1.18,29785011,TRUE,TRUE
+"IL33","GTF3AP1 - IL33","RANBP6, IL33","rs7848215","Asthma onset (childhood vs adult)","asthma, age at onset",9e-22,1.11,30929738,TRUE,TRUE
+"IL33","GTF3AP1 - IL33","","rs928412","Eosinophil percentage of white cells variance","eosinophil percentage of leukocytes",1e-21,0.0260154,40335489,TRUE,TRUE
+"IL33","IL33","","rs146597587","Asthma","asthma",5e-21,0.5162524,39789286,TRUE,TRUE
+"IL33","GTF3AP1 - IL33","RANBP6, IL33","rs992969","Asthma onset (childhood vs adult)","asthma, age at onset",1e-20,1.112,30929738,TRUE,TRUE
+"IL33","GTF3AP1 - IL33","IL33","rs144829310","Asthma (moderate or severe)","asthma",2e-20,1.21,30552067,TRUE,TRUE
+"IL33","GTF3AP1 - IL33","RANBP6, IL33","rs992969","Asthma","asthma",7e-20,1.1627907,29273806,TRUE,TRUE
+"IL33","RANBP6 - GTF3AP1","RANBP6, IL33","rs62557312","Asthma (adult onset)","adult onset asthma",8e-20,1.085,30929738,TRUE,TRUE
+"IL33","UHRF2","GLDC, IL33, TPD52L3, UHRF2","rs7864027","Asthma","asthma",4e-18,1.0790429,31619474,TRUE,TRUE
+"IL33","IL33","IL33, TPD52L3, UHRF2, RANBP6, KIAA2026, MIR4665","rs149045797","Asthma","asthma",4e-18,1.5411408,31959851,TRUE,TRUE
+"IL33","GTF3AP1 - IL33","IL33","rs7848215","Allergic rhinitis","allergic rhinitis",5e-18,1.116,31361310,TRUE,TRUE
+"IL33","GTF3AP1 - IL33","","rs1888909","Allergic rhinitis (PheCode 476)","allergic rhinitis",9e-18,0.05207,39024449,TRUE,TRUE
+"IL33","GTF3AP1 - IL33","RANBP6, IL33","rs992969","Asthma (adult onset)","adult onset asthma",3e-17,1.1,31036433,TRUE,TRUE
+"IL33","GTF3AP1 - IL33","NR","rs928413","Asthma (adult onset)","adult onset asthma",5e-17,1.19,31036433,TRUE,TRUE
+"IL33","GTF3AP1 - IL33","","rs3939286","Hayfever","seasonal allergic rhinitis",7e-17,0.083613336,39789286,TRUE,TRUE
+"IL33","IL33","GLDC, IL33, TPD52L3, UHRF2","rs146597587","Asthma","asthma",7e-17,1.4511191,31619474,TRUE,TRUE
+"IL33","GTF3AP1 - IL33","","rs992969","Asthma in gastrointestinal disease","asthma",1e-16,1.1629966,36344522,TRUE,TRUE
+"IL33","GTF3AP1 - IL33","IL33","rs928413","Asthma (time to onset)","asthma, age at onset",7e-16,1.19,27130862,TRUE,TRUE
+"IL33","GTF3AP1 - IL33","","rs10975479","Allergic rhinitis (PheCode 476)","allergic rhinitis",8e-16,0.05802,39024449,TRUE,TRUE
+"IL33","RANBP6 - GTF3AP1","RANBP6, KIAA2026, MIR4665, IL33, MLANA, ERMP1","rs4742151","Asthma","asthma",2e-15,1.0548,31959851,TRUE,TRUE
+"IL33","RANBP6 - GTF3AP1","RANBP6, IL33","rs340934","Asthma onset (childhood vs adult)","asthma, age at onset",1e-14,1.105,30929738,TRUE,TRUE
+"IL33","IL13, TH2LCRR","IL33","rs20541","Eczema","Eczematoid dermatitis",2e-14,1.174,31361310,TRUE,TRUE
+"IL33","RANBP6 - GTF3AP1","IL33, RANBP6","rs9775039","Allergic rhinitis","allergic rhinitis",2e-14,1.08,30013184,TRUE,TRUE
+"IL33","IL33","NR","rs55645596","Asthma (childhood onset)","childhood onset asthma",6e-14,NA,31669095,TRUE,TRUE
+"IL33","RANBP6 - GTF3AP1","IL33","rs340933","Childhood asthma with severe exacerbations","asthma exacerbation measurement",2e-13,1.37,33328473,TRUE,TRUE
+"IL33","RANBP6 - GTF3AP1","IL33","rs1342326","Childhood asthma with severe exacerbations","asthma exacerbation measurement",2e-13,1.31,33328473,TRUE,TRUE
+"IL33","GTF3AP1 - IL33","","rs928412","Circulating RNASE3 levels","amount of eosinophil cationic protein (human) in blood",4e-13,0.0422702,42097137,TRUE,TRUE
+"IL33","GTF3AP1 - IL33","","rs1888909","Takes medication for asthma?","drug use measurement, asthma",5e-13,0.07927,39024449,TRUE,TRUE
+"IL33","GTF3AP1 - IL33","IL33","rs928413","Asthma (childhood onset)","childhood onset asthma",9e-13,1.24,24241537,TRUE,TRUE
+"IL33","GTF3AP1 - IL33","","rs1888909","Biological Sibling: Asthma","asthma, family history",9e-13,0.07644,39024449,TRUE,TRUE
+"IL33","IL33","NR","rs149045797","Atopic asthma","atopic asthma",1e-12,NA,31669095,TRUE,TRUE
+"IL33","RANBP6 - GTF3AP1","IL33","rs2381416","Asthma","asthma",2e-12,NA,21804549,TRUE,TRUE
+"IL33","RANBP6 - GTF3AP1","RANBP6, IL33","rs62557312","Asthma onset (childhood vs adult)","asthma, age at onset",4e-12,1.098,30929738,TRUE,TRUE
+"IL33","GTF3AP1 - IL33","","rs992969","Asthma in cardiovascular disease","asthma",6e-12,1.1376901,36344522,TRUE,TRUE
+"IL33","GTF3AP1 - IL33","NR","rs7848215","Asthma (age of onset)","asthma",8e-12,1.031,31036433,TRUE,TRUE
+"IL33","IL33 - SELENOTP1",NA,"rs10815397","Eosinophil percentage of white cells","eosinophil percentage of leukocytes",3e-11,0.017099397,32888494,TRUE,TRUE
+"IL33","IL33","NR","rs146597587","Nonatopic asthma","asthma",4e-11,NA,31669095,TRUE,TRUE
+"IL33","GTF3AP1 - IL33","NR","rs928413","Asthma (age of onset)","asthma",5e-11,NA,31036433,TRUE,TRUE
+"IL33","GTF3AP1 - IL33","RANBP6, IL33","rs10975488","Allergy","allergic disease",8e-11,1.087,27182965,TRUE,TRUE
+"IL33","IL33","NR","rs146597587","Asthma (childhood onset)","childhood onset asthma",1e-10,NA,31669095,TRUE,TRUE
+"IL33","RANBP6 - GTF3AP1","RANBP6, IL33","rs343478","Allergic disease (asthma, hay fever or eczema)","allergic disease",3e-10,1.033,29083406,TRUE,TRUE
+"IL33","IL33","NR","rs16924144","Atopic asthma","atopic asthma",6e-10,NA,31669095,TRUE,TRUE
+"IL33","GTF3AP1 - IL33","RANBP6, IL33","rs7848215","Allergic disease (asthma, hay fever and/or eczema) (age of onset)","allergic disease, age at onset",8e-10,0.029,32603359,TRUE,TRUE
+"IL33","GTF3AP1 - IL33","RANBP6, IL33","rs7848215","Allergic disease (asthma, hay fever and/or eczema) (multivariate analysis)","allergic disease",8e-10,0.029,32603359,TRUE,TRUE
+"IL33","RANBP6 - GTF3AP1","IL33","rs1342326","Asthma","asthma",9e-10,1.2,20860503,TRUE,TRUE
+"IL33","RANBP6 - GTF3AP1","IL33","rs72699186","Asthma and hay fever","asthma, seasonal allergic rhinitis",2e-09,1.26,24388013,TRUE,TRUE
+"IL33","RANBP6 - GTF3AP1","RANBP6, IL33","rs7032572","Self-reported allergy","allergic disease",2e-09,0.1135,23817569,TRUE,TRUE
+"IL33","IL33","NR","rs146597587","Asthma (adult onset)","adult onset asthma",2e-09,NA,31669095,TRUE,TRUE
+"IL33","GTF3AP1 - IL33","NR","rs928413","Allergic disease (asthma, hay fever and/or eczema) (age of onset)","allergic disease, age at onset",3e-09,0.028,32603359,TRUE,TRUE
+"IL33","GTF3AP1 - IL33","","rs1888909","Eosinophil count","eosinophil count",3e-09,0.0762913,34594039,TRUE,TRUE
+"IL33","GTF3AP1 - IL33","","rs10975479","Chronic rhinitis or nasopharyngitis or pharyngitis (MTAG)","upper respiratory tract disorder",6e-09,1.02,36653354,TRUE,TRUE
+"IL33","GTF3AP1 - IL33","","rs142807069","Asthma (additive model)","asthma",1e-08,1.13,33893285,TRUE,TRUE
+"IL33","TPD52L3 - UHRF2","GLDC, IL33, TPD52L3, UHRF2","rs139939994","Asthma","asthma",1e-08,1.2131327,31619474,TRUE,TRUE
+"IL33","IL33","GLDC, IL33, TPD52 L3, UHRF2","rs12339348","Allergic disease (asthma, hay fever or eczema)","asthma, allergic disease",2e-08,1.07,29785011,TRUE,TRUE
+"IL33","GLDC","GLDC, IL33, TPD52L3, UHRF2","rs75636497","Asthma","asthma",2e-08,1.0568596,31619474,TRUE,TRUE
+"IL33","IL33","IL33, RANBP6, TPD52L3","rs12551256","Asthma (childhood onset)","childhood onset asthma",3e-08,1.1235955,29273806,TRUE,TRUE
+"IL33","RANBP6 - GTF3AP1","IL33, KIAA2026, MIR4665, RANBP6, TPD52L3","rs76962799","Allergic disease (asthma, hay fever or eczema)","asthma, allergic disease",4e-08,1.15,29785011,TRUE,TRUE
+"IL33","RANBP6 - GTF3AP1","IL33","rs413382","Asthma (time to onset)","asthma, age at onset",6e-08,1.15,27130862,TRUE,FALSE

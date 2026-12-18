@@ -1,0 +1,73 @@
+"gene","ensg","cell_type","value","rank"
+"FFAR2","ENSG00000126262","neutrophil",249.8,1
+"FFAR2","ENSG00000126262","eosinophil",85,2
+"FFAR2","ENSG00000126262","non-classical monocyte",6.5,3
+"FFAR2","ENSG00000126262","intermediate monocyte",5.6,4
+"FFAR2","ENSG00000126262","basophil",3.1,5
+"FFAR2","ENSG00000126262","classical monocyte",2.1,6
+"FFAR2","ENSG00000126262","myeloid DC",0.9,7
+"FFAR2","ENSG00000126262","naive B-cell",0.1,8
+"FFAR2","ENSG00000126262","plasmacytoid DC",0.1,8
+"FFAR2","ENSG00000126262","gdT-cell",0,10
+"FFAR2","ENSG00000126262","MAIT T-cell",0,10
+"FFAR2","ENSG00000126262","memory B-cell",0,10
+"FFAR2","ENSG00000126262","memory CD4 T-cell",0,10
+"FFAR2","ENSG00000126262","memory CD8 T-cell",0,10
+"FFAR2","ENSG00000126262","naive CD4 T-cell",0,10
+"FFAR2","ENSG00000126262","naive CD8 T-cell",0,10
+"FFAR2","ENSG00000126262","NK-cell",0,10
+"FFAR2","ENSG00000126262","T-reg",0,10
+"FFAR3","ENSG00000185897","neutrophil",2.8,1
+"FFAR3","ENSG00000185897","eosinophil",2.5,2
+"FFAR3","ENSG00000185897","intermediate monocyte",0.5,3
+"FFAR3","ENSG00000185897","non-classical monocyte",0.1,4
+"FFAR3","ENSG00000185897","basophil",0,5
+"FFAR3","ENSG00000185897","classical monocyte",0,5
+"FFAR3","ENSG00000185897","gdT-cell",0,5
+"FFAR3","ENSG00000185897","MAIT T-cell",0,5
+"FFAR3","ENSG00000185897","memory B-cell",0,5
+"FFAR3","ENSG00000185897","memory CD4 T-cell",0,5
+"FFAR3","ENSG00000185897","memory CD8 T-cell",0,5
+"FFAR3","ENSG00000185897","myeloid DC",0,5
+"FFAR3","ENSG00000185897","naive B-cell",0,5
+"FFAR3","ENSG00000185897","naive CD4 T-cell",0,5
+"FFAR3","ENSG00000185897","naive CD8 T-cell",0,5
+"FFAR3","ENSG00000185897","NK-cell",0,5
+"FFAR3","ENSG00000185897","plasmacytoid DC",0,5
+"FFAR3","ENSG00000185897","T-reg",0,5
+"HCAR2","ENSG00000182782","neutrophil",177.3,1
+"HCAR2","ENSG00000182782","basophil",38.8,2
+"HCAR2","ENSG00000182782","non-classical monocyte",24,3
+"HCAR2","ENSG00000182782","intermediate monocyte",5.3,4
+"HCAR2","ENSG00000182782","eosinophil",2.6,5
+"HCAR2","ENSG00000182782","classical monocyte",2.5,6
+"HCAR2","ENSG00000182782","myeloid DC",1.7,7
+"HCAR2","ENSG00000182782","memory B-cell",0.1,8
+"HCAR2","ENSG00000182782","gdT-cell",0,9
+"HCAR2","ENSG00000182782","MAIT T-cell",0,9
+"HCAR2","ENSG00000182782","memory CD4 T-cell",0,9
+"HCAR2","ENSG00000182782","memory CD8 T-cell",0,9
+"HCAR2","ENSG00000182782","naive B-cell",0,9
+"HCAR2","ENSG00000182782","naive CD4 T-cell",0,9
+"HCAR2","ENSG00000182782","naive CD8 T-cell",0,9
+"HCAR2","ENSG00000182782","NK-cell",0,9
+"HCAR2","ENSG00000182782","plasmacytoid DC",0,9
+"HCAR2","ENSG00000182782","T-reg",0,9
+"FOXP3","ENSG00000049768","T-reg",52,1
+"FOXP3","ENSG00000049768","memory CD4 T-cell",4.6,2
+"FOXP3","ENSG00000049768","naive CD4 T-cell",0.9,3
+"FOXP3","ENSG00000049768","MAIT T-cell",0.2,4
+"FOXP3","ENSG00000049768","memory CD8 T-cell",0.2,4
+"FOXP3","ENSG00000049768","intermediate monocyte",0.1,6
+"FOXP3","ENSG00000049768","basophil",0,7
+"FOXP3","ENSG00000049768","classical monocyte",0,7
+"FOXP3","ENSG00000049768","eosinophil",0,7
+"FOXP3","ENSG00000049768","gdT-cell",0,7
+"FOXP3","ENSG00000049768","memory B-cell",0,7
+"FOXP3","ENSG00000049768","myeloid DC",0,7
+"FOXP3","ENSG00000049768","naive B-cell",0,7
+"FOXP3","ENSG00000049768","naive CD8 T-cell",0,7
+"FOXP3","ENSG00000049768","neutrophil",0,7
+"FOXP3","ENSG00000049768","NK-cell",0,7
+"FOXP3","ENSG00000049768","non-classical monocyte",0,7
+"FOXP3","ENSG00000049768","plasmacytoid DC",0,7

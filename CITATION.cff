@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "Analysis code for 'The Allergic Set Point: Repositioning the Allergen Dose-Response Curve through Microbiota-Derived Short-Chain Fatty Acids'"
+version: 1.0.0
+date-released: 2026-12-18
+license: MIT
+authors:
+  - family-names: Song
+    given-names: Daeho
+  - family-names: Kim
+    given-names: Minku
+  - family-names: Kim
+    given-names: Jae Young

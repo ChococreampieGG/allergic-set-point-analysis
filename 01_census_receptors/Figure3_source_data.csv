@@ -1,0 +1,65 @@
+"row","group","gene","z","pooled_detection_pct","blocks","status","boot_frac_z_gt2","boot_outlined","compartment_flag"
+"enterocyte","Gate","FFAR2",-0.74,0.141,61,"interpreted",NA,FALSE,FALSE
+"enterocyte","Gate","FFAR3",-1.55,0.006,61,"interpreted",NA,FALSE,FALSE
+"enterocyte","Gate","HCAR2",-1.09,0.025,61,"interpreted",NA,FALSE,FALSE
+"enterocyte","Gate","FOXP3",-1.09,0.043,61,"interpreted",NA,FALSE,FALSE
+"intestine goblet cell","Gate","FFAR2",2.55,3.838,27,"interpreted",NA,FALSE,FALSE
+"intestine goblet cell","Gate","FFAR3",NA,0.031,27,"n/e",NA,FALSE,FALSE
+"intestine goblet cell","Gate","HCAR2",-0.62,0.031,27,"interpreted",NA,FALSE,FALSE
+"intestine goblet cell","Gate","FOXP3",-0.62,0.039,27,"interpreted",NA,FALSE,FALSE
+"basal cell","Gate","FFAR2",-0.29,0.116,45,"interpreted",NA,FALSE,FALSE
+"basal cell","Gate","FFAR3",-0.67,0.007,45,"interpreted",NA,FALSE,FALSE
+"basal cell","Gate","HCAR2",3,9.511,45,"interpreted",NA,FALSE,FALSE
+"basal cell","Gate","FOXP3",-0.81,0.179,45,"interpreted",NA,FALSE,FALSE
+"keratinocyte","Gate","FFAR2",NA,0.454,17,"n/e",NA,FALSE,FALSE
+"keratinocyte","Gate","FFAR3",NA,0.01,17,"n/e",NA,FALSE,FALSE
+"keratinocyte","Gate","HCAR2",NA,31.328,17,"n/e",NA,FALSE,FALSE
+"keratinocyte","Gate","FOXP3",NA,0.064,17,"n/e",NA,FALSE,FALSE
+"mast cell","Amplifier","FFAR2",-0.37,0.145,118,"interpreted",NA,FALSE,FALSE
+"mast cell","Amplifier","FFAR3",4.71,4.485,118,"interpreted",0.995,TRUE,TRUE
+"mast cell","Amplifier","HCAR2",-0.53,0.33,118,"interpreted",NA,FALSE,FALSE
+"mast cell","Amplifier","FOXP3",-0.29,0.069,118,"interpreted",NA,FALSE,FALSE
+"ILC (pooled)","Amplifier","FFAR2",0.11,0.477,77,"z>0, detection<0.5%",NA,FALSE,FALSE
+"ILC (pooled)","Amplifier","FFAR3",-0.46,0.261,77,"interpreted",NA,FALSE,FALSE
+"ILC (pooled)","Amplifier","HCAR2",-0.38,0.185,77,"interpreted",NA,FALSE,FALSE
+"ILC (pooled)","Amplifier","FOXP3",-0.61,0.134,77,"interpreted",NA,FALSE,FALSE
+"neutrophil","Amplifier","FFAR2",7.91,22.242,56,"interpreted",1,TRUE,FALSE
+"neutrophil","Amplifier","FFAR3",0.77,0.23,56,"z>0, detection<0.5%",NA,FALSE,FALSE
+"neutrophil","Amplifier","HCAR2",4.23,9.781,56,"interpreted",0.974,TRUE,FALSE
+"neutrophil","Amplifier","FOXP3",-0.28,0.079,56,"interpreted",NA,FALSE,FALSE
+"classical monocyte","Amplifier","FFAR2",2.58,5.588,50,"interpreted",NA,FALSE,FALSE
+"classical monocyte","Amplifier","FFAR3",1.86,1.021,50,"interpreted",NA,FALSE,FALSE
+"classical monocyte","Amplifier","HCAR2",4.96,3.79,50,"interpreted",NA,FALSE,FALSE
+"classical monocyte","Amplifier","FOXP3",-0.39,0.073,50,"interpreted",NA,FALSE,FALSE
+"non-classical monocyte","Amplifier","FFAR2",10.19,9.854,39,"interpreted",1,TRUE,FALSE
+"non-classical monocyte","Amplifier","FFAR3",10.68,4.353,39,"interpreted",1,TRUE,TRUE
+"non-classical monocyte","Amplifier","HCAR2",1.38,3.003,39,"interpreted",NA,FALSE,FALSE
+"non-classical monocyte","Amplifier","FOXP3",-0.38,0.096,39,"interpreted",NA,FALSE,FALSE
+"monocyte","Amplifier","FFAR2",5.98,6.278,107,"interpreted",NA,FALSE,FALSE
+"monocyte","Amplifier","FFAR3",6.39,1.111,107,"interpreted",NA,FALSE,FALSE
+"monocyte","Amplifier","HCAR2",4.93,5.409,107,"interpreted",0.995,TRUE,FALSE
+"monocyte","Amplifier","FOXP3",-0.36,0.119,107,"interpreted",NA,FALSE,FALSE
+"macrophage","Amplifier","FFAR2",3.19,3.839,259,"interpreted",1,TRUE,FALSE
+"macrophage","Amplifier","FFAR3",5.1,1.348,259,"interpreted",0.995,TRUE,FALSE
+"macrophage","Amplifier","HCAR2",2.58,7.945,259,"interpreted",0.975,TRUE,FALSE
+"macrophage","Amplifier","FOXP3",-0.34,0.106,259,"interpreted",NA,FALSE,FALSE
+"dendritic cell","Amplifier","FFAR2",-0.14,1.261,165,"interpreted",NA,FALSE,FALSE
+"dendritic cell","Amplifier","FFAR3",-0.04,0.418,165,"interpreted",NA,FALSE,FALSE
+"dendritic cell","Amplifier","HCAR2",0.93,4.502,165,"interpreted",0,FALSE,FALSE
+"dendritic cell","Amplifier","FOXP3",-0.72,0.139,165,"interpreted",NA,FALSE,FALSE
+"regulatory T cell","Brake","FFAR2",-0.59,0.022,95,"interpreted",0,FALSE,FALSE
+"regulatory T cell","Brake","FFAR3",0.29,0.086,95,"z>0, detection<0.5%",0.02,FALSE,FALSE
+"regulatory T cell","Brake","HCAR2",-0.59,0.033,95,"interpreted",0,FALSE,FALSE
+"regulatory T cell","Brake","FOXP3",17.1,34.887,95,"interpreted",1,TRUE,FALSE
+"adipocyte","Other","FFAR2",-0.19,0.187,21,"interpreted",NA,FALSE,FALSE
+"adipocyte","Other","FFAR3",NA,0.011,21,"n/e",NA,FALSE,FALSE
+"adipocyte","Other","HCAR2",3.16,4.444,21,"interpreted",NA,FALSE,FALSE
+"adipocyte","Other","FOXP3",-0.47,0.148,21,"interpreted",NA,FALSE,FALSE
+"microglial cell","Other","FFAR2",2.44,0.235,82,"z>0, detection<0.5%",NA,FALSE,FALSE
+"microglial cell","Other","FFAR3",2.71,0.086,82,"z>0, detection<0.5%",NA,FALSE,FALSE
+"microglial cell","Other","HCAR2",1.32,0.097,82,"z>0, detection<0.5%",NA,FALSE,FALSE
+"microglial cell","Other","FOXP3",-0.04,0.151,82,"interpreted",NA,FALSE,FALSE
+"oligodendrocyte","Other","FFAR2",-0.3,0.033,98,"interpreted",NA,FALSE,FALSE
+"oligodendrocyte","Other","FFAR3",4.72,0.102,98,"z>0, detection<0.5%",NA,FALSE,FALSE
+"oligodendrocyte","Other","HCAR2",-0.51,0.008,98,"interpreted",NA,FALSE,FALSE
+"oligodendrocyte","Other","FOXP3",-0.27,0.114,98,"interpreted",NA,FALSE,FALSE
